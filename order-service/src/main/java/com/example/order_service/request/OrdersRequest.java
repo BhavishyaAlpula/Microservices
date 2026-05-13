@@ -1,0 +1,23 @@
+package com.example.order_service.request;
+
+public class OrdersRequest {
+
+    private Long productId;
+    private Long quantity;
+
+    public Long getProductId() {
+        return productId;
+    }
+
+    public void setProductId(Long productId) {
+        this.productId = productId;
+    }
+
+    public Long getQuantity() {
+        return quantity;
+    }
+
+    public void setQuantity(Long quantity) {
+        this.quantity = quantity;
+    }
+}
